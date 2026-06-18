@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect</title>
+    <link rel="stylesheet" href="sec.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CareConnect</h1>
+        <p>Healthcare Support Portal for NGOs</p>
+    </header>
+
+    <section class="container">
+
+        <div class="card">
+            <h2>Patient Support Form</h2>
+
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="number" id="age" placeholder="Age">
+
+            <textarea id="issue" placeholder="Describe your health concern"></textarea>
+
+            <button onclick="generateSummary()">Submit</button>
+
+            <div id="result"></div>
+        </div>
+
+        <div class="card">
+            <h2>Volunteer Registration</h2>
+
+            <input type="text" id="volunteer-name" placeholder="Full Name">
+            <input type="email" id="volunteer-email" placeholder="Email">
+
+            <select id="volunteer-role">
+                <option>First Aid</option>
+                <option>Patient Support</option>
+                <option>Community Outreach</option>
+            </select>
+
+            <button>Register</button>
+        </div>
+
+    </section>
+
+    <section class="faq">
+        <h2>FAQ Chatbot Concept</h2>
+
+        <p><b>Q:</b> How can I request help?</p>
+        <p><b>A:</b> Fill the Patient Support Form.</p>
+
+        <p><b>Q:</b> Is this service free?</p>
+        <p><b>A:</b> Yes, NGO support is free.</p>
+    </section>
+
+    <script src="Thir.js"></script>
+</body>
+
+</html>
