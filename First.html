@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect</title>
+    <meta name="description" content="CareConnect - Healthcare Support Portal for NGOs">
+    <link rel="stylesheet" href="Sec.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CareConnect</h1>
+        <p>Healthcare Support Portal for NGOs</p>
+    </header>
+
+    <main>
+        <section class="container">
+
+            <div class="card">
+                <h2>Patient Support Form</h2>
+
+                <form id="patient-form" novalidate>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Full Name" required aria-required="true">
+
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="Age" min="0" required aria-required="true">
+
+                    <label for="issue">Describe your health concern</label>
+                    <textarea id="issue" name="issue" placeholder="Describe your health concern" required aria-required="true"></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div id="result" aria-live="polite"></div>
+            </div>
+
+            <div class="card">
+                <h2>Volunteer Registration</h2>
+
+                <form id="volunteer-form" novalidate>
+                    <label for="volunteer-name">Full Name</label>
+                    <input type="text" id="volunteer-name" name="volunteer-name" placeholder="Full Name" required aria-required="true">
+
+                    <label for="volunteer-email">Email</label>
+                    <input type="email" id="volunteer-email" name="volunteer-email" placeholder="Email" required aria-required="true">
+
+                    <label for="volunteer-role">Role</label>
+                    <select id="volunteer-role" name="volunteer-role">
+                        <option>First Aid</option>
+                        <option>Patient Support</option>
+                        <option>Community Outreach</option>
+                    </select>
+
+                    <button type="submit">Register</button>
+                </form>
+
+                <div id="volunteer-result" aria-live="polite"></div>
+            </div>
+
+        </section>
+
+        <section class="faq">
+            <h2>FAQ Chatbot Concept</h2>
+
+            <p><b>Q:</b> How can I request help?</p>
+            <p><b>A:</b> Fill the Patient Support Form.</p>
+
+            <p><b>Q:</b> Is this service free?</p>
+            <p><b>A:</b> Yes, NGO support is free.</p>
+        </section>
+    </main>
+
+    <div id="toast" role="status" aria-live="assertive" class="toast" hidden></div>
+
+    <script src="Third.js"></script>
+</body>
+
+</html>
